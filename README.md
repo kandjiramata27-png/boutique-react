@@ -11,6 +11,7 @@ npm run dev
 
 1. Appels à afficherPanier() et afficherCatalogue() : Atelier 1 : ... appels à afficherPanier() et ... à afficherCatalogue().
 Atelier 2 : aucun, React met l'écran à jour quand l'état change.
+Dans l'atelier 1, j'appelais afficherPanier() 3 fois et afficherCatalogue() 1 fois. Dans l'atelier 2, aucune fois : React met l'écran à jour quand l'état change.
 
 2. Fichiers identiques, et pourquoi : types.ts, catalogue.ts, outils.ts et panier.ts sont identiques, car ils contiennent seulement des données et des calculs, sans toucher à la page.
 
